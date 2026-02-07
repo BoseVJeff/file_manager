@@ -1,6 +1,6 @@
 {
-    "recommendations": [
-        "dart-code.flutter",
-        "pflannery.vscode-versionlens"
-    ]
+  "recommendations": [
+    "dart-code.flutter",
+    "legalfina.npm-version-lens"
+  ]
 }
